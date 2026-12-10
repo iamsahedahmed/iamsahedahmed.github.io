@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#101713"/>
+  <circle cx="960" cy="120" r="260" fill="#c9f36a" opacity=".12"/>
+  <path d="M790 0L1200 410M680 0L1200 520M570 0L1200 630" stroke="#f2f3e9" opacity=".08" stroke-width="1"/>
+  <text x="88" y="115" fill="#c9f36a" font-family="monospace" font-size="18" letter-spacing="5">PORTFOLIO / 2026</text>
+  <text x="82" y="300" fill="#f2f3e9" font-family="Arial, sans-serif" font-size="106" font-weight="700">Sahed Ahmed</text>
+  <text x="90" y="382" fill="#c9f36a" font-family="Arial, sans-serif" font-size="42">Software &amp; Web Developer</text>
+  <text x="90" y="520" fill="#a7b0a7" font-family="monospace" font-size="18" letter-spacing="4">THOUGHTFUL WORK. USEFUL OUTCOMES.</text>
+  <text x="1070" y="555" fill="#c9f36a" font-family="Arial, sans-serif" font-size="54" font-weight="700">SA.</text>
+</svg>

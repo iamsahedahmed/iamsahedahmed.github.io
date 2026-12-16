@@ -1,169 +1,188 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101713">
-  <meta name="description" content="The portfolio of Sahed Ahmed — selected work, skills, experience, and ways to connect.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Sahed Ahmed — Portfolio">
-  <meta property="og:description" content="Selected work, skills, experience, and ways to connect.">
-  <meta property="og:image" content="assets/og-image.svg">
-  <title>Sahed Ahmed — Portfolio</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css">
-  <script src="assets/js/site-data.js" defer></script>
-  <script src="assets/js/main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sahed Ahmed | Ethical Hacker, Cybersecurity Expert & Web Developer</title>
+<meta name="description" content="Sahed Ahmed: ethical hacker, cybersecurity expert, software and web developer with 15 years of experience. Penetration testing, security audits and secure web development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1524;--surface:#15213a;--line:#25365a;--text:#e8ecf4;--muted:#9aa8c4;--amber:#ffb547;--teal:#4fd1c5;--r:14px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font:400 1.05rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:12px}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:40px}
+nav{position:sticky;top:0;z-index:10;background:rgba(13,21,36,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+nav b{font:700 1.15rem "Space Grotesk",sans-serif}
+nav ul{display:flex;gap:26px;list-style:none;padding:0}
+nav a{text-decoration:none;color:var(--muted);font-weight:600;transition:color .2s}
+nav a:hover{color:var(--amber)}
+.hero{padding:72px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);margin-bottom:18px}
+.hero p{color:var(--muted);max-width:52ch;margin-bottom:28px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:13px 26px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--amber);transition:transform .2s,background .2s}
+.btn.main{background:var(--amber);color:#1a1200}
+.btn:hover{transform:translateY(-3px)}
+.term{margin-top:34px;background:#09101c;border:1px solid var(--line);border-radius:var(--r);padding:16px 20px;font:.92rem/1.7 ui-monospace,Menlo,Consolas,monospace;color:var(--teal);min-height:112px;max-width:520px}
+.term i{color:var(--muted);font-style:normal}
+.term .cur{display:inline-block;width:8px;height:1em;background:var(--teal);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.photo{position:relative;justify-self:center;width:min(100%,340px)}
+.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--amber);border-radius:26px;animation:float 5s ease-in-out infinite}
+.photo img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:26px}
+@keyframes float{50%{transform:translate(6px,6px)}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.stat{padding:22px;background:var(--surface);border-radius:var(--r);border:1px solid var(--line)}
+.stat strong{display:block;font:700 2.2rem "Space Grotesk",sans-serif;color:var(--amber)}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:48px}
+.about p+p{margin-top:14px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start}
+.chip{padding:8px 16px;border:1px solid var(--line);background:var(--surface);border-radius:999px;font-size:.95rem;transition:border-color .2s,color .2s}
+.chip:hover{border-color:var(--teal);color:var(--teal)}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:26px 56px}
+.skill div{display:flex;justify-content:space-between;font-weight:600;margin-bottom:8px}
+.bar{height:8px;background:var(--surface);border-radius:8px;overflow:hidden}
+.bar span{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,var(--teal),var(--amber));transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);border-color:var(--amber)}
+.card h3{font-size:1.25rem;margin:10px 0}
+.card p{color:var(--muted);font-size:.98rem}
+.card .ico{font-size:1.9rem}
+.tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px;font-size:.82rem;color:var(--teal)}
+.time{position:relative;margin-left:10px;padding-left:34px;border-left:2px solid var(--line)}
+.step{position:relative;padding-bottom:38px}
+.step::before{content:"";position:absolute;left:-43px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--amber)}
+.step b{color:var(--amber);font-family:"Space Grotesk",sans-serif}
+.step h3{font-size:1.2rem;margin:2px 0 6px}
+.step p{color:var(--muted);max-width:62ch}
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px}
+.links{list-style:none;padding:0;display:grid;gap:12px}
+.links a{display:block;padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);text-decoration:none;transition:border-color .2s}
+.links a:hover{border-color:var(--teal)}
+form{display:grid;gap:14px}
+input,textarea{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--teal);border-color:transparent}
+form button{justify-self:start;cursor:pointer;font:600 1rem inherit;font-family:inherit;background:var(--amber);color:#1a1200;border:0}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:.92rem}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+.hero .wrap,.about,.contact,.skills,.grid,.stats{grid-template-columns:1fr}
+nav ul{gap:14px;font-size:.9rem}nav b{display:none}
+section{padding:64px 0}.photo{order:-1;width:min(70%,280px)}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="site-shell">
-    <header class="site-header" id="top">
-      <a class="brand" href="#top" aria-label="Sahed Ahmed home">
-        <span class="brand-mark">SA<span>.</span></span>
-        <span class="brand-name" data-profile="name">Sahed Ahmed</span>
-      </a>
+<nav><div class="wrap"><b>Sahed Ahmed</b>
+<ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#journey">Journey</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
 
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
-        <span></span><span></span>
-      </button>
+<header class="hero"><div class="wrap">
+<div>
+<h1>I find the weak spots before attackers do. 🛡️</h1>
+<p>I'm Sahed Ahmed, an ethical hacker, cybersecurity expert and web developer. For 15 years I've tested, secured and built websites and software for people who can't afford to be breached.</p>
+<div class="btns"><a class="btn main" href="#contact">Hire me</a><a class="btn" href="#projects">View my work</a></div>
+<div class="term" aria-label="Terminal animation"><i>sahed@secure:~$</i> <span id="t"></span><span class="cur"></span></div>
+</div>
+<div class="photo"><img src="Sahed_Ahmed.jpg" alt="Portrait of Sahed Ahmed"></div>
+</div></header>
 
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#expertise">Expertise</a>
-        <a href="#projects">Projects</a>
-        <a href="#journey">Journey</a>
-        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
-      </nav>
-    </header>
+<section id="about"><div class="wrap">
+<h2>About me 👨‍💻</h2>
+<div class="about">
+<div class="rv">
+<p>I think like an attacker and build like an engineer. Every project I take on gets two checks: does it work well, and can it be broken?</p>
+<p>I run penetration tests, audit code and servers, and develop fast, clean web applications with security built in from the first line of code.</p>
+<div class="stats">
+<div class="stat"><strong data-n="15">0</strong>years of experience</div>
+<div class="stat"><strong data-n="100">0</strong>% security-first builds</div>
+<div class="stat"><strong data-n="24">0</strong>/7 mindset on threats</div>
+</div></div>
+<div class="chips rv"><span class="chip">🕵️ Ethical hacking</span><span class="chip">🔐 Cybersecurity</span><span class="chip">🌐 Web development</span><span class="chip">💻 Software engineering</span><span class="chip">🐞 Bug hunting</span><span class="chip">☁️ Server hardening</span></div>
+</div></div></section>
 
-    <main id="main">
-      <section class="hero section-wrap" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> PORTFOLIO <span class="eyebrow-line"></span> <span data-profile="location">BANGLADESH</span></p>
-          <h1 id="hero-title">Hello, I’m <span class="hero-name" data-profile="firstName">Sahed</span><span class="hero-period">.</span><br><span class="hero-outline">I build for</span> <span class="hero-accent">what’s next.</span></h1>
-          <p class="hero-role" data-profile="headline">Software &amp; Web Developer</p>
-          <p class="hero-intro" data-profile="tagline">I turn ideas into useful digital experiences through thoughtful design and dependable technology.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
-            <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="hero-footnote"><span class="scroll-mark" aria-hidden="true"></span><span>SCROLL TO EXPLORE</span><span class="footnote-index">01 / 05</span></div>
-        </div>
+<section id="skills"><div class="wrap">
+<h2>Skills ⚡</h2>
+<p class="lead">The tools and techniques I use every day.</p>
+<div class="skills" id="sk">
+<div class="skill"><div><span>Penetration testing</span><span>95%</span></div><div class="bar"><span data-w="95"></span></div></div>
+<div class="skill"><div><span>Web app security (OWASP Top 10)</span><span>95%</span></div><div class="bar"><span data-w="95"></span></div></div>
+<div class="skill"><div><span>Vulnerability assessment</span><span>92%</span></div><div class="bar"><span data-w="92"></span></div></div>
+<div class="skill"><div><span>Network and server security</span><span>90%</span></div><div class="bar"><span data-w="90"></span></div></div>
+<div class="skill"><div><span>Front-end (HTML, CSS, JavaScript)</span><span>93%</span></div><div class="bar"><span data-w="93"></span></div></div>
+<div class="skill"><div><span>Back-end and databases</span><span>88%</span></div><div class="bar"><span data-w="88"></span></div></div>
+</div></div></section>
 
-        <div class="hero-art" aria-label="Abstract portfolio illustration">
-          <div class="art-orbit orbit-one"></div>
-          <div class="art-orbit orbit-two"></div>
-          <div class="art-grid"></div>
-          <div class="art-sun"></div>
-          <div class="art-card art-card-top"><span class="card-label">CURRENT FOCUS</span><strong data-profile="focus">Building meaningful things</strong><span class="card-corner">↗</span></div>
-          <div class="art-monogram"><span data-profile="initials">SA</span><i></i></div>
-          <div class="art-card art-card-bottom"><span class="card-label">APPROACH</span><strong>Curiosity <span>×</span> Craft</strong><span class="card-index">NO. 001</span></div>
-          <span class="art-coordinate coordinate-top">24° 53' N</span>
-          <span class="art-coordinate coordinate-bottom">DIGITAL / HUMAN</span>
-        </div>
-        <div class="hero-side-label">INDEPENDENT THINKING · INTENTIONAL BUILDING</div>
-      </section>
+<section id="projects"><div class="wrap">
+<h2>Projects 🚀</h2>
+<p class="lead">A selection of my security and development work. Replace these with your real projects.</p>
+<div class="grid">
+<article class="card rv"><div class="ico">🔍</div><h3>Web Security Audit</h3><p>Full penetration test of a business website, with a clear report of every weakness and how to fix it.</p><div class="tags"><span>OWASP</span><span>Burp Suite</span><span>Reporting</span></div></article>
+<article class="card rv"><div class="ico">🛒</div><h3>Secure E-commerce Site</h3><p>An online store with protected logins, safe payments and defenses against common attacks.</p><div class="tags"><span>JavaScript</span><span>API security</span><span>HTTPS</span></div></article>
+<article class="card rv"><div class="ico">🧰</div><h3>Vulnerability Scanner Tool</h3><p>A custom tool that checks sites for common misconfigurations and flags the risks.</p><div class="tags"><span>Python</span><span>Automation</span><span>Linux</span></div></article>
+</div></div></section>
 
-      <section class="ticker" aria-label="Personal philosophy">
-        <div class="ticker-track" aria-hidden="true">
-          <span>THINK CLEARLY</span><b>✳</b><span>BUILD THOUGHTFULLY</span><b>✳</b><span>KEEP LEARNING</span><b>✳</b><span>MAKE IT USEFUL</span><b>✳</b>
-          <span>THINK CLEARLY</span><b>✳</b><span>BUILD THOUGHTFULLY</span><b>✳</b><span>KEEP LEARNING</span><b>✳</b><span>MAKE IT USEFUL</span><b>✳</b>
-        </div>
-      </section>
+<section id="journey"><div class="wrap">
+<h2>My journey 🧭</h2>
+<p class="lead">From curious coder to security professional. Update the years and details to match your story.</p>
+<div class="time">
+<div class="step rv"><b>2011</b><h3>Started coding and exploring</h3><p>Began with websites and soon wondered how they could be broken. That curiosity became my career.</p></div>
+<div class="step rv"><b>2015</b><h3>Moved into ethical hacking</h3><p>Started security testing, bug hunting and learning how real attackers think.</p></div>
+<div class="step rv"><b>2019</b><h3>Full-stack and secure development</h3><p>Combined development and security to deliver software that is safe by design.</p></div>
+<div class="step rv"><b>2026</b><h3>Protecting clients today</h3><p>Helping businesses find weaknesses, fix them and stay ahead of threats.</p></div>
+</div></div></section>
 
-      <section class="content-section about-section section-wrap" id="about">
-        <div class="section-heading">
-          <p class="section-kicker">01 — A LITTLE ABOUT ME</p>
-          <span class="section-aside">THE PERSON BEHIND THE PIXELS</span>
-        </div>
-        <div class="about-grid">
-          <h2 class="section-title">Good work starts<br>with <em>good questions.</em></h2>
-          <div class="about-body">
-            <p class="about-lead" data-profile="aboutLead">I’m Sahed — a curious builder who enjoys turning complex ideas into clear, useful experiences.</p>
-            <p data-profile="aboutBody">I believe the best digital products balance thoughtful details with practical outcomes. I value learning, clear communication, and building things that make a real difference for the people who use them.</p>
-            <a class="underlined-link" href="#contact">A little more about working together <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <div class="principles-row">
-          <article class="principle"><span class="principle-number">01</span><h3>Think deeply</h3><p>Understand the problem before reaching for a solution.</p></article>
-          <article class="principle"><span class="principle-number">02</span><h3>Build simply</h3><p>Make the useful choice, and make the details feel effortless.</p></article>
-          <article class="principle"><span class="principle-number">03</span><h3>Grow constantly</h3><p>Stay curious, learn from feedback, and keep improving.</p></article>
-        </div>
-      </section>
+<section id="contact"><div class="wrap">
+<h2>Contact 📬</h2>
+<p class="lead">Need a security check or a secure website? Tell me about it.</p>
+<div class="contact">
+<ul class="links rv">
+<li><a href="mailto:ahmdsahed375@gmail.com">📧 ahmdsahed375@gmail.com</a></li>
+<li><a href="https://github.com/iamsahedahmed" target="_blank" rel="noopener">🐙 GitHub</a></li>
+<li><a href="#" target="_blank" rel="noopener">🔗 LinkedIn (add your link)</a></li>
+</ul>
+<form class="rv" id="f">
+<input name="name" placeholder="Your name" required aria-label="Your name">
+<input name="email" type="email" placeholder="Your email" required aria-label="Your email">
+<textarea name="msg" rows="5" placeholder="How can I help?" required aria-label="Message"></textarea>
+<button class="btn main" type="submit">Send message</button>
+</form>
+</div></div></section>
 
-      <section class="content-section expertise-section" id="expertise">
-        <div class="section-wrap">
-          <div class="section-heading">
-            <p class="section-kicker">02 — WHAT I BRING</p>
-            <span class="section-aside">TOOLS ARE A MEANS, NOT THE GOAL</span>
-          </div>
-          <div class="expertise-intro">
-            <h2 class="section-title">My <em>toolkit.</em></h2>
-            <p>A growing set of skills and tools I use to move ideas from concept to execution.</p>
-          </div>
-          <div class="skills-grid" id="skills-grid">
-            <div class="empty-state compact-empty"><span class="empty-symbol">＋</span><p>Add your skills in <code>assets/js/site-data.js</code> to show your toolkit here.</p></div>
-          </div>
-          <div class="skills-note"><span class="note-star">✳</span><span>Always learning. Always refining.</span><span class="note-rule"></span><span class="note-code">SKILLS / 2026</span></div>
-        </div>
-      </section>
+<footer>© <span id="y"></span> Sahed Ahmed. Built securely. 🔒</footer>
 
-      <section class="content-section projects-section section-wrap" id="projects">
-        <div class="section-heading">
-          <p class="section-kicker">03 — SELECTED WORK</p>
-          <span class="section-aside">A FEW THINGS MADE WITH INTENTION</span>
-        </div>
-        <div class="projects-heading-row">
-          <h2 class="section-title">Proof in the <em>work.</em></h2>
-          <p>Ideas become meaningful when they leave the notebook. Here is where selected projects will live.</p>
-        </div>
-        <div class="projects-grid" id="projects-grid">
-          <div class="empty-state projects-empty"><span class="empty-symbol">✳</span><div><strong>Work in progress</strong><p>Add your real projects in <code>assets/js/site-data.js</code>. Each project can include a short story, its technology, and a live link.</p></div></div>
-        </div>
-      </section>
-
-      <section class="content-section journey-section" id="journey">
-        <div class="section-wrap">
-          <div class="section-heading">
-            <p class="section-kicker">04 — THE JOURNEY</p>
-            <span class="section-aside">EXPERIENCE · EDUCATION · GROWTH</span>
-          </div>
-          <div class="journey-layout">
-            <div><h2 class="section-title">A path of<br><em>progress.</em></h2><p class="journey-caption">Every chapter adds a new perspective. This timeline is ready for your experience and education.</p></div>
-            <div class="timeline" id="timeline">
-              <div class="empty-state timeline-empty"><span class="empty-symbol">↗</span><p>Add experience and education entries in <code>assets/js/site-data.js</code> to build your timeline.</p></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact-section section-wrap" id="contact">
-        <div class="contact-topline"><span class="section-kicker">05 — WHAT’S NEXT?</span><span class="contact-index">OPEN TO GOOD CONVERSATIONS</span></div>
-        <h2>Have a good<br>idea? <em>Let’s talk.</em></h2>
-        <p class="contact-copy">Have a project in mind, an opportunity to discuss, or simply want to connect? I’d be glad to hear from you.</p>
-        <div class="contact-actions">
-          <a class="button button-light" id="email-link" href="https://www.linkedin.com/in/sahed-ahmed-b93bb5251/">Start a conversation <span aria-hidden="true">↗</span></a>
-          <a class="contact-secondary" data-profile-link="linkedin" href="https://www.linkedin.com/in/sahed-ahmed-b93bb5251/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="contact-decoration" aria-hidden="true">SA<span>.</span></div>
-      </section>
-    </main>
-
-    <footer class="site-footer section-wrap">
-      <a class="footer-brand" href="#top"><span class="brand-mark">SA<span>.</span></span><span data-profile="name">Sahed Ahmed</span></a>
-      <p>Designed with intention. Built for the web.</p>
-      <div class="footer-links">
-        <a data-profile-link="linkedin" href="https://www.linkedin.com/in/sahed-ahmed-b93bb5251/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-        <a data-profile-link="github" href="#" hidden>GitHub ↗</a>
-        <a href="#top">Back to top ↑</a>
-      </div>
-      <span class="copyright">© <span id="current-year">2026</span> <span data-profile="name">Sahed Ahmed</span></span>
-    </footer>
-  </div>
-  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+// Terminal typing
+var lines=['whoami -> Sahed Ahmed','scan target --deep ... 3 issues found','patching ... your site is now secure ✔'],li=0,ci=0,el=document.getElementById('t');
+var still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function type(){var s=lines[li];if(still){el.textContent=lines[lines.length-1];return}
+ if(ci<=s.length){el.textContent=s.slice(0,ci++);setTimeout(type,45)}
+ else{setTimeout(function(){li=(li+1)%lines.length;ci=0;type()},1400)}}
+type();
+// Reveal on scroll, bars, counters
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+ var t=e.target;t.classList.add('in');
+ t.querySelectorAll('[data-w]').forEach(function(b){b.style.width=b.dataset.w+'%'});
+ t.querySelectorAll('[data-n]').forEach(function(n){var end=+n.dataset.n,c=0,st=Math.max(1,Math.ceil(end/40));
+  var iv=setInterval(function(){c=Math.min(end,c+st);n.textContent=c;if(c>=end)clearInterval(iv)},35)});
+ io.unobserve(t)})},{threshold:.2});
+document.querySelectorAll('.rv,#sk').forEach(function(x){io.observe(x)});
+// Contact form opens the visitor's email app
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(this);
+ location.href='mailto:ahmdsahed375@gmail.com?subject='+encodeURIComponent('Portfolio message from '+d.get('name'))+'&body='+encodeURIComponent(d.get('msg')+'\n\nReply to: '+d.get('email'))});
+</script>
 </body>
 </html>
